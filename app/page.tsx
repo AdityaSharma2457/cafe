@@ -329,7 +329,7 @@ export default function Home() {
         <button className="admin-open" type="button" onClick={() => void openChef()}>
           {authenticated ? "Chef dashboard" : "Chef sign in"}
         </button>
-        <h1>🍕 Dishu’s Cafe</h1>
+        <h1>🍕 11:11 Cafe</h1>
         <p>Fresh from the oven · Made with love</p>
       </header>
       <main className="customer-main">
@@ -397,7 +397,7 @@ export default function Home() {
           <p className="note">Your order goes straight to the cafe kitchen.</p>
         </section>
       </main>
-      <footer>© Dishu’s Cafe</footer>
+      <footer>© 11:11 Cafe</footer>
 
       {modalOpen && (
         <div className="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">

@@ -1,4 +1,4 @@
-# Dishu's Cafe
+# 11:11 Cafe
 
 A Next.js cafe ordering app deployed to Cloudflare Workers with Cloudflare D1. Customers can browse the menu and place orders; the chef dashboard can manage dishes and orders.
 
