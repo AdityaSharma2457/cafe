@@ -49,6 +49,8 @@ npx wrangler d1 migrations apply cafe-db --remote
 
 Do not apply the initial migration to an existing database unless Wrangler reports it as already applied or you have confirmed the schema is empty. The migration creates tables and seeds menu records; it is not a data import for an existing SQLite database. Remote migration application is intentionally a separate step from deploying the Worker.
 
+The table selector supports tables 1–11. For an existing database that has already applied `0001_init.sql`, confirm `0002_expand_table_numbers.sql` is the only pending migration, then apply it with the command above before deploying the updated app.
+
 ## Build and deploy
 
 ```powershell

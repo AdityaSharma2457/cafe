@@ -376,7 +376,7 @@ export default function Home() {
           </ul>
           <div className="total"><span>Total</span><span>{money(total)}</span></div>
           <div className="tables">
-            {[1, 2, 3].map((table) => (
+            {Array.from({ length: 11 }, (_, index) => index + 1).map((table) => (
               <button
                 type="button"
                 key={table}

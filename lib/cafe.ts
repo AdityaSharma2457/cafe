@@ -179,7 +179,7 @@ export async function createOrder(data: Record<string, unknown>) {
   const name = data.name ?? "";
   const notes = data.notes ?? "";
   const items = data.items;
-  if (!Number.isInteger(table) || ![1, 2, 3].includes(table as number)) {
+  if (!Number.isInteger(table) || (table as number) < 1 || (table as number) > 11) {
     throw new CafeError("Please select a valid table.");
   }
   if (typeof name !== "string" || name.length > 80) throw new CafeError("Name must be 80 characters or fewer.");
